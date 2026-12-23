@@ -1,0 +1,23 @@
+{
+  "skill_name": "cinematic-sequence-video",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Preciso do vídeo da hero do site de uma marca de relógios de luxo (paleta: preto grafite, aço escovado, detalhes em ouro rosé). O site é scroll-scrubbed: começa no relógio em close, e conforme o scroll a câmera se afasta e revela a cidade à noite pela janela do ateliê. Quero plano sequência, nível comercial Rolex/BMW, com profundidade de campo. Me entregue o briefing completo, o prompt final para o Seedance 2.5 (com duração, fps, resolução, cameraMotion), a lista do que não pode aparecer, e como eu vou checar se ficou bom antes de aprovar. Não gere o vídeo, só o plano.",
+      "expected_output": "A complete brief (journey, rig, lens/DoF, single light, three-colour palette, text-safe zone, exclusions, duration/fps/res, rest frame), one paragraph prompt starting with the continuity line, model settings, an exclusion list, a QA plan with measurable thresholds (motion, luminance band, saturation, level horizon) and the upscale/extract steps.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "gerei um vídeo pro hero de um site de energia solar com o Seedance e o cliente disse que 'parece colagem': o vídeo tem 3 cenas (telhado com painéis, sala de controle, cidade de drone) emendadas com dissolve e cada uma tem uma cor diferente, a do telhado bem laranja e a da sala azulada. Ele quer 'tipo um take só', estilo faers.tech. Já gastei créditos, então quero saber o que dá pra salvar com ffmpeg e o que precisa regerar, e como regerar certo desta vez. Os arquivos são a.mp4 b.mp4 c.mp4 (8 s cada, 1080p).",
+      "expected_output": "Diagnosis in faers terms (plain dissolves read as edits; palette drift), a measurement step with the contact-sheet script, an ffmpeg unify recipe for the grade drift with a clear limit on what it can fix, a recommended route (B with pass-through/warp joins designed in the prompts, or A regeneration as one take), chapter prompts sharing the continuity and grade lines, the stitch script with the right transition, and cut fractions for the page.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Quero um vídeo de fundo pra section 'Sobre' do site de uma consultoria financeira (azul marinho + dourado). Só um loop bonito de escritório, 8 segundos, cinematográfico. Escreve o prompt.",
+      "expected_output": "A prompt that names one time of day (blue hour or night practicals fit navy/gold), the three palette anchors, a foreground/background depth split, a slow constant camera, a calm zone for the copy, and the full exclusion list including screens; plus model, duration 8 s, 1080p, 24 fps and a note on cost and upscale.",
+      "files": []
+    }
+  ]
+}
